@@ -1,0 +1,33 @@
+# Rust / Cargo
+/target
+**/*.rs.bk
+
+# Build & Distribution
+/dist
+*.exe
+*.msix
+*.manifest
+
+# Personal / Family Assets & Generated Media
+assets/family/
+scratch/
+generated_media/
+cache_photos/
+test_*
+
+# Asset-generation scripts with local machine paths
+generate_*.py
+illustrators*.py
+master_pixar_compiler.py
+verify_and_download_all_photos.py
+tools/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

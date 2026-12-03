@@ -1,0 +1,26 @@
+name = "Pet Triggers"
+
+[[pair]]
+image = "img_rubber_bone.png"
+sound = "snd_squeaky_toy.wav"
+label = "Rubber Bone"
+
+[[pair]]
+image = "img_tennis_ball.png"
+sound = "snd_ball_bounce.wav"
+label = "Tennis Ball"
+
+[[pair]]
+image = "img_treat_bag.png"
+sound = "snd_snack_rustle.wav"
+label = "Treat Bag"
+
+[[pair]]
+image = "img_red_laser_dot.png"
+sound = "snd_bird_chirp_fast.wav"
+label = "Laser Dot"
+
+[[pair]]
+image = "img_swimming_fish.png"
+sound = "snd_water_splash.wav"
+label = "Fish"

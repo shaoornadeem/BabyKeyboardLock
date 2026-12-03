@@ -1,0 +1,31 @@
+name = "Musical & Sensory"
+
+[[pair]]
+image = "img_sparkle_star.png"
+sound = "snd_xylophone_c5.wav"
+label = "Sparkle Star"
+
+[[pair]]
+image = "img_rainbow_bubble.png"
+sound = "snd_bubble_pop.wav"
+label = "Rainbow Bubble"
+
+[[pair]]
+image = "img_giggling_sun.png"
+sound = "snd_baby_giggle.wav"
+label = "Giggling Sun"
+
+[[pair]]
+image = "img_magic_wand.png"
+sound = "snd_fairy_chimes.wav"
+label = "Magic Wand"
+
+[[pair]]
+image = "img_color_balloons.png"
+sound = "snd_party_horn_soft.wav"
+label = "Balloons"
+
+[[pair]]
+image = "img_piano_key_red.png"
+sound = "snd_piano_note_do.wav"
+label = "Piano Key"

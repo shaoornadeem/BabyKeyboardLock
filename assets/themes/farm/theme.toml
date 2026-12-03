@@ -1,0 +1,36 @@
+name = "Farm & Cute Animals"
+
+[[pair]]
+image = "img_friendly_cow.png"
+sound = "snd_cow_moo.wav"
+label = "Cow"
+
+[[pair]]
+image = "img_happy_puppy.png"
+sound = "snd_dog_happy_bark.wav"
+label = "Puppy"
+
+[[pair]]
+image = "img_playful_kitten.png"
+sound = "snd_cat_soft_meow.wav"
+label = "Kitten"
+
+[[pair]]
+image = "img_yellow_duckling.png"
+sound = "snd_duck_quack.wav"
+label = "Duckling"
+
+[[pair]]
+image = "img_smiling_pig.png"
+sound = "snd_pig_oink.wav"
+label = "Pig"
+
+[[pair]]
+image = "img_lion_cub.png"
+sound = "snd_lion_roar_soft.wav"
+label = "Lion Cub"
+
+[[pair]]
+image = "img_little_frog.png"
+sound = "snd_frog_ribbit.wav"
+label = "Frog"

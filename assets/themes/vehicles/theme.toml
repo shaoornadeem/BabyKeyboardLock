@@ -1,0 +1,26 @@
+name = "Vehicles & Action"
+
+[[pair]]
+image = "img_red_firetruck.png"
+sound = "snd_truck_honk.wav"
+label = "Firetruck"
+
+[[pair]]
+image = "img_steam_train.png"
+sound = "snd_train_choo_choo.wav"
+label = "Steam Train"
+
+[[pair]]
+image = "img_cartoon_airplane.png"
+sound = "snd_airplane_whoosh.wav"
+label = "Airplane"
+
+[[pair]]
+image = "img_race_car.png"
+sound = "snd_car_vroom.wav"
+label = "Race Car"
+
+[[pair]]
+image = "img_tugboat.png"
+sound = "snd_boat_horn.wav"
+label = "Tugboat"
